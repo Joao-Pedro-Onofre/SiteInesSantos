@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .ring-animated::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 9999px;
+    background:
+      radial-gradient(120px 80px at 40% 0%, rgba(255,195,160,.6), transparent),
+      radial-gradient(120px 80px at 60% 0%, rgba(246,114,128,.6), transparent),
+      radial-gradient(150px 120px at 50% 0%, rgba(192,108,132,.3), transparent);
+    filter: blur(2px) saturate(140%);
+    transform-origin: center;
+    animation: halo-spin 6s linear infinite;
+    z-index: -1;
+  }
+}
