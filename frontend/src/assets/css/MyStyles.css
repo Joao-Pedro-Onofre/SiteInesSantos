@@ -91,3 +91,116 @@
 .exp-title{
 	font-size: 20px;
 }
+
+/*
+---------------------------------------------------------
+                      Mobile Responsive
+---------------------------------------------------------
+
+ */
+
+/* ===== Mobile-only tweaks (<=768px) ===== */
+@media (max-width: 768px) {
+
+  #header{
+    display: none !important;
+  }
+
+  /* 1) Hero fills the screen & centers content */
+  .hero {
+    min-height: 100vh;    /* fallback */
+    min-height: 100svh;   /* modern mobiles */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+
+  /* Make your background image cover the viewport */
+  #hero .filter {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+  #hero .filter > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* Keep the foreground text above the image */
+  .hero .container {
+    position: relative;
+    z-index: 2;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  /* Space & center socials/buttons if you add actions */
+  .hero .social-links {
+    margin-top: 1rem;
+    display: inline-flex;
+    gap: .75rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* 2) About-me avatar a bit smaller on phones */
+  /* Your markup uses .avatar + .avatar_images */
+  /* Keep outer ring structure but fix scale/padding */
+  .about .avatar-ring {
+    width: clamp(120px, 35vw, 300px);
+    height: clamp(120px, 35vw, 300px);
+    padding: 2px; /* slightly thinner ring */
+  }
+
+  /* Fix the white inner ring */
+  .about .avatar_images {
+    padding: 3px;
+    background: #fff;
+    border-radius: 50%;
+    overflow: hidden;
+  }
+
+  /* Make sure the image fills the circle perfectly */
+  .about .avatar_images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+}
+
+/* Helpful for iOS notches */
+@supports (height: 100svh) {
+  @media (max-width: 768px) {
+    .hero { min-height: 100svh; }
+  }
+}
+
+@media (max-width: 1200px) {
+  .navmenu {
+    position: relative;
+  }
+  .navmenu ul {
+    position: fixed;
+    top: var(--header-h, 64px);
+    left: 0;
+    right: 0;
+    height: calc(100svh - var(--header-h, 64px));
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(6px);
+    margin: 0;
+    padding: 1.25rem;
+    display: none;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .navmenu.is-open ul {
+    display: flex;
+  }
+}
