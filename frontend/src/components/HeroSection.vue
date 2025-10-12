@@ -15,7 +15,7 @@
 			</div>
 
 			<div class="button-section mt-3">
-				<a class="btn btn-primary" href="#about">O meu CV</a>
+				<a class="btn btn-primary" href="/docs/Curriculo_Ines_Santos.pdf" target="_blank">O meu CV</a>
 			</div>
 		</div>
 	</section>

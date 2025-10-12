@@ -7,7 +7,7 @@
 				<h3 class="timeline-title">{{ title }}</h3>
 				<span class="company">{{ company }}</span>
 			</div>
-			<div class="timeline-body">
+			<div class="timeline-body whitespace-pre-line">
 				<p>{{ body }}</p>
 			</div>
 		</div>
