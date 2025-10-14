@@ -8,11 +8,13 @@
 			<h2>Inês Santos</h2>
 			<p>Sou <span ref="typedEl" class="typed"></span></p>
 
+			<!--
 			<div class="social-links">
 				<a href="#"><i class="bi bi-linkedin"></i></a>
 				<a href="#"><i class="bi bi-facebook"></i></a>
 				<a href="#"><i class="bi bi-instagram"></i></a>
 			</div>
+		-->
 
 			<div class="button-section mt-3">
 				<a class="btn btn-primary" href="/docs/Curriculo_Ines_Santos.pdf" target="_blank">O meu CV</a>
