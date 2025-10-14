@@ -63,14 +63,7 @@ const work = [
 ]
 
 const education = [
-<<<<<<< Updated upstream
-	{ icon: 'bi bi-mortarboard-fill', title: 'Desenvolvimento Web e Multimédia (TeSP)', company: 'Instituto Politécnico de Leiria - 2019 - 2021', body: '⮞ Desenvolvimento web\n⮞ Design gráfico\n⮞ Design web\n⮞ Desenvolvimento de bases de dados e Backend\n⮞ Desenvolvimento de conteudos multimédia' },
-	{ icon: 'bi bi-mortarboard-fill', title: 'Bachelors Degree', company: 'University Name - 2002 - 2006', body: 'Far far away, behind the word mountains...' },
-	{ icon: 'bi bi-mortarboard-fill', title: 'Diploma Course', company: 'College Name - 1999 - 2001', body: 'Far far away, behind the word mountains...' },
-	{ icon: 'bi bi-mortarboard-fill', title: 'Graduation', company: 'College Name - 1994 - 1998', body: 'Far far away, behind the word mountains...' }
-=======
 	{ icon: 'bi bi-mortarboard-fill', title: 'Curso Técnico Superior Profissional de Contabilidade e Gestão', company: 'Instituto Politécnico de Pombal - 2002 - 2006' },
 	{ icon: 'bi bi-mortarboard-fill', title: 'Curso Profissional de Técnicas de Secretariado', company: 'Secundária de Pombal - Data' },
->>>>>>> Stashed changes
 ]
 </script>

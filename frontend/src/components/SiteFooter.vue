@@ -20,7 +20,6 @@
 			<!---
 			<div class="copyright">
 				<span>Copyright</span> <strong class="px-1 sitename">Folio</strong> <span>All Rights Reserved</span>
->>>>>>> Stashed changes
 			</div>
 			<div class="credits">
 				Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
